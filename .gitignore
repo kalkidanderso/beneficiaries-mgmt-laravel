@@ -41,6 +41,7 @@ $RECYCLE.BIN/
 #-------------------------
 # These should never be under version control,
 # as it poses a security risk.
+.env
 .vagrant
 Vagrantfile
 
@@ -119,12 +120,7 @@ _modules/*
 /api/
 
 # Visual Studio Code
+.vscode/
 
 /results/
 /phpunit*.xml
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-.gitignore
-config.bat
-node_modules
